@@ -1,9 +1,9 @@
 import java.util.ArrayList;
 
 public class Pedido {
-    public Cliente comprador;
-    public ArrayList<ItemCardapio> itensCardapio;
-    public Endereco endereco;
+    private Cliente comprador;
+    private ArrayList<ItemCardapio> itensCardapio;
+    private Endereco endereco;
 
     public Pedido(Cliente comprador, String rua, int numero) {
         setComprador(comprador);
