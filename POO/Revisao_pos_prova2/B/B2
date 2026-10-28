@@ -1,0 +1,17 @@
+
+
+if (itens.contains(item)) { 
+    throw new IllegalArgumentException("Item já incluído no orçamento"); 
+}
+
+1) Deveria ser IllegalStateException e não IllegalArgumentException, pois oque esta errado
+é o estado do array itens(ja existe esse item la dentro) e não um argumento inválido.
+
+2) Resultado obtido: Basicamente iria jogar o erro de illegalArgumentException, mas o correto seria jogar o erro de IllegalStateException;
+   Resultado esperado: iria jogar o erro de IllegalStateException;
+
+3)
+if (itens.contains(item)) { 
+    throw new IllegalStateException("Item já incluído no orçamento"); 
+}
+

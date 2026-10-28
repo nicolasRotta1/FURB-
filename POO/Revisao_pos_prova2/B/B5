@@ -1,0 +1,31 @@
+public ItemSetup(String descricao, double precoBase) { 
+    totalItens++; 
+    codigo = totalItens; 
+    if (precoBase <= 0) { 
+        throw new IllegalArgumentException("Preço base inválido"); 
+    } 
+    this.descricao = descricao; 
+    this.precoBase = precoBase; 
+} 
+
+
+1) tem um incrementador antes de uma validação, então se o preço for inválido 
+ele vai incrementar o total de itens mesmo assim, então o total de itens não vai bater 
+com a quantidade de itens válidos. O ideal seria colocar o incremento depois da validação.
+
+
+2) Resultado obtido: se o preço for inválido ele vai incrementar o total de itens mesmo assim;
+   Resultado esperado: se o preço for inválido ele não vai incrementar o total de itens.
+
+
+3)
+
+public ItemSetup(String descricao, double precoBase) { 
+    if (precoBase <= 0) { 
+        throw new IllegalArgumentException("Preço base inválido"); 
+    } 
+    totalItens++; 
+    codigo = totalItens; 
+    this.descricao = descricao; 
+    this.precoBase = precoBase; 
+} 

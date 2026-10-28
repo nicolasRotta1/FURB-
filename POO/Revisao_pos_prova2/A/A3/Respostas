@@ -1,0 +1,13 @@
+
+1)
+
+|             Par               |   Relação  |                    Por quê                       |
+|            ---                |     ---    |                     ---                          |
+| Gerente e Funcionário         | Herança    | Porque o gerente também é um funcionário.        |
+| Carro e Motor                 | Composição | Porque o motor é parte do carro.                 |
+| Playlist e Música             | Agregação  | Porque uma playlist contém várias músicas.       |
+| Pedido e Endereco de entrega  | Composição | Porque o pedido contem o Endereco de entrega     |
+
+
+2) Primeiro porque essa extensão não faria sentido, o Enderenço deve ser um atributo de pedido, não é para ser extendido.
+

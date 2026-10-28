@@ -1,0 +1,27 @@
+Peca placa = new Peca("Placa de vídeo", 2500.0, 1); 
+orcamento.adicionarItem(placa); 
+System.out.println("Solicitante: " + orcamento.getSolicitante()); 
+System.out.println(orcamento.getItens()); 
+orcamento.adicionarItem(placa); 
+
+
+1) devia ter sido criada como itemSetup, pois o polimorfismo é mais facil de usar,
+e não como Peca, que é uma classe mais especifica. tambem no orcamento.getsolicitante() devia ser usado o getNome(),
+pois o solicitante é um objeto do tipo Cliente, e não uma String. A ultima linha vai dar erro, 
+pois o item ja foi adicionado, e o metodo adicionarItem() não permite itens duplicados.
+
+
+
+Correção:
+
+Cliente cliente = new Cliente("Marina Souza", "123.456.789-00");
+Orcamento orcamento = new Orcamento(cliente, "Blumenau", 7);
+
+ItemSetup placa = new Peca("Placa de vídeo", 2500.0, 1);
+orcamento.adicionarItem(placa);
+
+System.out.println("Solicitante: " + orcamento.getSolicitante());
+System.out.println(orcamento.getItens());
+
+orcamento.adicionarItem(placa);
+

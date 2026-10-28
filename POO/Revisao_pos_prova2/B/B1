@@ -1,0 +1,12 @@
+
+1) Deveria ser >= e não >, pois se for > ele não vai pegar o que é igual a 5,
+e como o add vem depois da validação iria deixar adicionar mais um..
+
+2) Resultado obtido: se o size for 5 iria passar e adicionar o 6;
+   Resultado esperado: não iria passar se o size for 5;
+
+if (itens.size() >= 5) { 
+    throw new IllegalStateException("Orçamento lotado"); 
+} 
+itens.add(item);
+

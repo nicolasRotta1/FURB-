@@ -1,0 +1,21 @@
+
+
+if (item == null) throw new IllegalArgumentException("Item inválido"); 
+if (itens.size() == 5) throw new IllegalStateException("Orçamento lotado"); 
+if (itens.contains(item)) throw new IllegalStateException("Item já incluído no orçamento"); 
+
+1) A ordem de validação esta errada, não se deve validar se o item ja esta na lista 
+antes de validar se a lista esta cheia, pois se a lista estiver cheia e o item ja estiver 
+na lista, ele iria jogar o erro de "Orçamento lotado" e não o erro de 
+"Item já incluído no orçamento".
+
+2) Resultado obtido: iria jogar o erro de "Orçamento lotado" e não o erro de "Item já incluído no orçamento".
+   Resultado esperado: iria jogar o erro de "Item já incluído no orçamento".
+
+
+3) 
+if (item == null) throw new IllegalArgumentException("Item inválido"); 
+if (itens.contains(item)) throw new IllegalStateException("Item já incluído no orçamento"); 
+if (itens.size() == 5) throw new IllegalStateException("Orçamento lotado"); 
+
+

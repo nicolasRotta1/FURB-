@@ -1,0 +1,23 @@
+@Override 
+public double calcularGarantiaEstendida() { 
+    return getPrecoBase() * quantidade * 0.15; 
+} 
+
+1) O método calcularGarantiaEstendida está correto, pois ele está pegando o 
+preço base do item e multiplicando pela quantidade e por 0.15, 
+que é o valor da garantia estendida. Oque pode não estar tao correto é fazer o calculo inteiro
+sem pegar um possivel metodo que calcula o preço total dos itens.
+
+2) Resultado obtido: faz todo o calculo.
+    Resultado esperado: deveria chamar um metodo para calcular o valor total e depois so dar
+    *0.15
+
+3)
+public double calcularTotal() {
+    return getPrecoBase() * quantidade;
+}
+
+@Override 
+public double calcularGarantiaEstendida() { 
+    return calcularTotal() * 0.15; 
+} 
