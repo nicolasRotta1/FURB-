@@ -13,24 +13,24 @@ public class MusicaTest {
     }
 
     @Test 
-    @DisplayName ("PL01 - Duração com minutos e segundos resulta em 02:05")
+    @DisplayName ("PL01 - Duração com minutos e segundos resulta em 2:05")
     public void getDuracaoFormatada_duracaoComMinutosESegundos_retornaFormatoCorreto() {
         Musica m = new Musica("Teste", "Artista", 125);
-        assertEquals("02:05", m.getDuracaoFormatada());
+        assertEquals("2:05", m.getDuracaoFormatada());
     }
 
     @Test 
-    @DisplayName("PL01 - Duração redonda em minutos resulta em 01:30")
+    @DisplayName("PL01 - Duração redonda em minutos resulta em 1:30")
     public void getDuracaoFormatada_duracaoRedonda_retornaFormatoCorreto() {
         Musica m = new Musica("Teste", "Artista", 90);
-        assertEquals("01:30", m.getDuracaoFormatada());
+        assertEquals("1:30", m.getDuracaoFormatada());
     }
 
     @Test
-    @DisplayName("PL01 - Menos de um minuto deve mostrar zero à esquerda")
+    @DisplayName("PL01 - Menos de um minuto deve mostrar segundos com zero à esquerda")
     public void getDuracaoFormatada_menosDeUmMinuto_retornaZeroAEsquerda() {
         Musica m = new Musica("Teste", "Artista", 5);
-        assertEquals("00:05", m.getDuracaoFormatada());
+        assertEquals("0:05", m.getDuracaoFormatada());
     }
 
     @Test
@@ -41,10 +41,10 @@ public class MusicaTest {
     }
 
     @Test
-    @DisplayName("PL01 - Duração de 599 segundos resulta em 09:59")
+    @DisplayName("PL01 - Duração de 599 segundos resulta em 9:59")
     public void getDuracaoFormatada_valorLogoAbaixoDeDezMinutos_retornaFormatoCorreto() {
         Musica m = new Musica("Teste", "Artista", 599);
-        assertEquals("09:59", m.getDuracaoFormatada());
+        assertEquals("9:59", m.getDuracaoFormatada());
     }
 
     @Test

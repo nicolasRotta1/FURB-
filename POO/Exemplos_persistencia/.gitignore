@@ -1,0 +1,6 @@
+# Saida local da compilacao.
+/out/
+*.class
+
+# Arquivos gerados pelos exemplos de persistencia.
+/dados/

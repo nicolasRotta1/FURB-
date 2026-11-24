@@ -273,7 +273,7 @@ public class Plataforma {
 		
 		// Montar a fila com os itens da playlist
 		for (int i = 0; i < playlist.getQuantidade(); i++) {
-			fila.add((Reproduzivel) playlist.getNaPosicao(i));
+			fila.add(playlist.getNaPosicao(i));
 		}
 
 		// Se o plano tem anúncios e há anúncios cadastrados, intercalar anúncios
@@ -288,7 +288,7 @@ public class Plataforma {
 				
 				// A cada 2 itens, adicionar um anúncio
 				if (itemsAdicionados % 2 == 0 && indiceAnuncio < anuncios.size()) {
-					filaComAnuncios.add((Reproduzivel) anuncios.get(indiceAnuncio));
+					filaComAnuncios.add(anuncios.get(indiceAnuncio));
 					indiceAnuncio = (indiceAnuncio + 1) % anuncios.size();
 				}
 			}
@@ -305,6 +305,10 @@ public class Plataforma {
 
 	public int getTotalMusicas() {
 		return acervo.size();
+	}
+
+	public Conteudo[] getConteudos() {
+		return acervo.toArray(new Conteudo[0]);
 	}
 
 	public Musica[] getMusicas() {

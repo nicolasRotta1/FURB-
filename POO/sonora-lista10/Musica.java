@@ -64,12 +64,6 @@ public class Musica extends Conteudo {
         this.album = album.trim();
     }
 
-    public String getDuracaoFormatada() {
-        int minutos = getDuracaoSegundos() / 60;
-        int segundos = getDuracaoSegundos() % 60;
-        return String.format("%02d:%02d", minutos, segundos);
-    }
-
     @Override
     public String toString() {
         return super.toString() + " - " + artista + " (" + album + ")";

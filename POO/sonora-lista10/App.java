@@ -1,9 +1,5 @@
 import java.util.Scanner;
 
-// Conteudo c = new Conteudo("Generico", 120); // ERRO: Conteudo é abstract e não pode ser instanciada.
-// Plano p = new Plano("Generico", 1); // ERRO: Plano é abstract e não pode ser instanciada.
-// class PlanoFake extends PlanoGratuito { } // ERRO: PlanoGratuito é final e não pode ser estendida.
-
 public class App {
 	private static String lerTextoValido(Scanner sc, String mensagem) {
 		while (true) {
@@ -112,7 +108,7 @@ public class App {
 						reproduzirConteudo(sc, plataforma);
 						break;
 					case 8:
-						listarAcervo(plataforma.getMusicas(), plataforma.getTotalMusicas());
+						listarAcervo(plataforma.getConteudos());
 						break;
 					case 9:
 						gerenciarPlaylists(sc, plataforma);
@@ -461,7 +457,7 @@ public class App {
 			return;
 		}
 
-		listarAcervo(plataforma.getMusicas(), plataforma.getTotalMusicas());
+		listarAcervo(plataforma.getConteudos());
 		int id = lerInteiroValido(sc, "ID do conteudo: ");
 		if (id == 0) {
 			return;
@@ -590,7 +586,7 @@ public class App {
 			return;
 		}
 
-		listarAcervo(plataforma.getMusicas(), plataforma.getTotalMusicas());
+		listarAcervo(plataforma.getConteudos());
 		int id = lerInteiroValido(sc, "ID da musica para atualizar: ");
 		if (id == 0) {
 			return;
@@ -618,7 +614,7 @@ public class App {
 			return;
 		}
 
-		listarAcervo(plataforma.getMusicas(), plataforma.getTotalMusicas());
+		listarAcervo(plataforma.getConteudos());
 		int id = lerInteiroValido(sc, "ID do conteudo para remover: ");
 		if (id == 0) {
 			return;
@@ -784,16 +780,15 @@ public class App {
 
 	// Lista todo o acervo de musicas, caso nao haja musicas cadastradas, informa que o acervo esta vazio
 	
-	private static void listarAcervo(Musica[] musicas, int quantidade) {
-		if (quantidade == 0) {
+	private static void listarAcervo(Conteudo[] conteudos) {
+		if (conteudos.length == 0) {
 			System.out.println("Acervo vazio.");
 			return;
 		}
 
-		for (int indice = 0; indice < quantidade; indice++) {
-			Musica musica = musicas[indice];
-			System.out.println(musica.getId() + " - " + musica.getTitulo() + " - "
-					+ musica.getArtista() + " (" + musica.getDuracaoFormatada() + ")");
+		for (int indice = 0; indice < conteudos.length; indice++) {
+			Conteudo conteudo = conteudos[indice];
+			exibirConteudo(conteudo);
 		}
 	}
 

@@ -37,13 +37,6 @@ public abstract class Conteudo implements Reproduzivel {
         return duracaoSegundos;
     }
 
-    @Override 
-    public String getDuracaoFormatada() {
-        int minutos = duracaoSegundos / 60;
-        int segundos = duracaoSegundos % 60;
-        return String.format("%02d:%02d", minutos, segundos);
-    }
-
     public void setDuracaoSegundos(int duracaoSegundos) {
         if (duracaoSegundos <= 0) {
             throw new IllegalArgumentException("Duração inválida: a duração deve ser maior que zero.");
