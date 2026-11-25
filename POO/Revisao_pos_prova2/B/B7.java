@@ -1,5 +1,3 @@
-package B;
-
 public class B7 {
     private String codigo;
     private String descricao;

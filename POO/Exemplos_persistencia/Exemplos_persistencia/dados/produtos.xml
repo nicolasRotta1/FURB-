@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="21.0.7" class="java.beans.XMLDecoder">
+ <object class="java.util.ArrayList">
+  <void method="add">
+   <object class="persistencia.Produto">
+    <void property="codigo">
+     <int>10</int>
+    </void>
+    <void property="descricao">
+     <string>Mouse sem fio</string>
+    </void>
+    <void property="preco">
+     <double>89.9</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="persistencia.Produto">
+    <void property="codigo">
+     <int>20</int>
+    </void>
+    <void property="descricao">
+     <string>Teclado mecanico</string>
+    </void>
+    <void property="preco">
+     <double>249.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="persistencia.Produto">
+    <void property="codigo">
+     <int>30</int>
+    </void>
+    <void property="descricao">
+     <string>Monitor 24 polegadas</string>
+    </void>
+    <void property="preco">
+     <double>899.99</double>
+    </void>
+   </object>
+  </void>
+ </object>
+</java>

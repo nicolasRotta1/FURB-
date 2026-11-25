@@ -1,0 +1,3 @@
+10;Mouse sem fio;89.9
+20;Teclado mecanico gamer;299.90
+30;Monitor 24 polegadas;899.99
